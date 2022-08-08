@@ -1,0 +1,1 @@
+![Italics & bolds](https://github.com/Uzzy2200/Studieteknik/blob/main/thumbnail_1.png)
