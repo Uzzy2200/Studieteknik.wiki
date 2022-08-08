@@ -3,3 +3,4 @@
 ### Mark Down: [Tutorial](https://www.markdowntutorial.com/)
 
 * [Italics and Bolds](https://github.com/Uzzy2200/Studieteknik/wiki/Italics-and-bolds)
+* [Headers](https://github.com/Uzzy2200/Studieteknik/blob/main/thumbnail_2.png)
