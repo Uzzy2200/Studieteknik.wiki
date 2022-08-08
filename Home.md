@@ -7,4 +7,5 @@
 * [Links](https://github.com/Uzzy2200/Studieteknik/wiki/Links)
 * [Blockquotes](https://github.com/Uzzy2200/Studieteknik/blob/main/thumbnail_5.png)
 * [Lists](https://github.com/Uzzy2200/Studieteknik/wiki/Lists)
+
 *[Paragraphs](https://github.com/Uzzy2200/Studieteknik/blob/main/thumbnail_7.png)
