@@ -1,0 +1,1 @@
+![Lists](https://github.com/Uzzy2200/Studieteknik/blob/main/thumbnail_6.1.png)
