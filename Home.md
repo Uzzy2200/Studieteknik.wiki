@@ -4,4 +4,4 @@
 
 * [Italics and Bolds](https://github.com/Uzzy2200/Studieteknik/wiki/Italics-and-bolds)
 * [Headers](https://github.com/Uzzy2200/Studieteknik/blob/main/thumbnail_2.png)
-*![Links](https://github.com/Uzzy2200/Studieteknik/wiki/Links)
+* [Links](https://github.com/Uzzy2200/Studieteknik/wiki/Links)
