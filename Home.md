@@ -19,8 +19,8 @@ Softwareudviklingsmodel
 [My burndown chart](https://github.com/users/Uzzy2200/projects/1)
 
 ### Design UI
-[Mockup for app](https://github.com/Uzzy2200/Studieteknik/wiki/Mockup)
+*[Mockup for app](https://github.com/Uzzy2200/Studieteknik/wiki/Mockup)
 
-[Wireframe for app](https://github.com/Uzzy2200/Studieteknik/wiki/Wireframe)
+*[Wireframe for app](https://github.com/Uzzy2200/Studieteknik/wiki/Wireframe)
 
-[Use Case](https://github.com/Uzzy2200/Studieteknik/wiki/Use-Case)
+*[Use Case](https://github.com/Uzzy2200/Studieteknik/wiki/Use-Case)
