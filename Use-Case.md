@@ -1,0 +1,1 @@
+![Use Case](https://github.com/Uzzy2200/Studieteknik/blob/main/Image.jpeg)
