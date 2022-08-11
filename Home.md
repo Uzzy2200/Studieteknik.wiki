@@ -9,3 +9,5 @@
 * [Lists](https://github.com/Uzzy2200/Studieteknik/wiki/Lists)
 
 * [Paragraphs](https://github.com/Uzzy2200/Studieteknik/blob/main/thumbnail_7.png)
+
+[My burndown chart](https://github.com/users/Uzzy2200/projects/1)
