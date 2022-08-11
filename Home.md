@@ -22,3 +22,5 @@ Softwareudviklingsmodel
 [Mockup for app](https://github.com/Uzzy2200/Studieteknik/wiki/Mockup)
 
 [Wireframe for app](https://github.com/Uzzy2200/Studieteknik/wiki/Wireframe)
+
+[Use Case](https://github.com/Uzzy2200/Studieteknik/wiki/Use-Case)
