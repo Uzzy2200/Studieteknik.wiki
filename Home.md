@@ -20,3 +20,5 @@ Softwareudviklingsmodel
 
 ### Design UI
 [Mockup for app](https://github.com/Uzzy2200/Studieteknik/wiki/Mockup)
+
+[Wireframe for app](https://github.com/Uzzy2200/Studieteknik/wiki/Wireframe)
