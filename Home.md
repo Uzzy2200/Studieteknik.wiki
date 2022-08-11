@@ -10,6 +10,8 @@
 
 * [Paragraphs](https://github.com/Uzzy2200/Studieteknik/blob/main/thumbnail_7.png)
 
+
+Softwareudviklingsmodel
 * Vandfald
 * Agile
 * Agile
