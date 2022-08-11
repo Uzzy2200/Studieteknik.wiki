@@ -10,4 +10,8 @@
 
 * [Paragraphs](https://github.com/Uzzy2200/Studieteknik/blob/main/thumbnail_7.png)
 
+* Vandfald
+* Agile
+* Agile
+
 [My burndown chart](https://github.com/users/Uzzy2200/projects/1)
